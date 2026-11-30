@@ -31,10 +31,10 @@ export const CONTACT_CARDS = [
 			"Send us your questions and care needs — we respond promptly with guidance",
 		content: (
 			<a
-				href="mailto:unityhomecare874@gmail.com"
+				href="mailto:unitycarehomes2017@gmail.com"
 				className="text-purple-600 dark:text-purple-400 font-semibold hover:underline transition-colors"
 			>
-				unityhomecare874@gmail.com
+				unitycarehomes2017@gmail.com
 			</a>
 		),
 		gradient: "from-purple-500 to-pink-500",
