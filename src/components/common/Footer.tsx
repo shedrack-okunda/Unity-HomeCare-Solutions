@@ -1,4 +1,4 @@
-import { Heart, Mail, Phone } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
 
 const Footer = () => {
