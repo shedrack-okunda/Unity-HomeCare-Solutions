@@ -12,9 +12,9 @@ const Navbar = () => {
 					{/* Logo */}
 					<Link to="/" className="flex items-center space-x-3">
 						<img
-							src="/images/unitylogo.png"
+							src="/images/unitylogo.jpeg"
 							alt="Unity Logo"
-							className="w-10 h-10 rounded-full"
+							className="w-12 h-12 rounded-full"
 						/>
 						<span className="text-md font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
 							Unity HomeCare

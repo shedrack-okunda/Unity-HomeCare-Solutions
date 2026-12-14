@@ -94,7 +94,7 @@ const Testimonials = () => {
 					<button
 						onClick={prevSlide}
 						aria-label="Previous testimonial"
-						className="absolute left-0 sm:left-2 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/90 dark:bg-gray-800/90 border border-gray-200/80 dark:border-gray-700 shadow-lg text-gray-700 dark:text-white hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+						className="absolute left-0 sm:left-0 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/90 dark:bg-gray-800/90 border border-gray-200/80 dark:border-gray-700 shadow-lg text-gray-700 dark:text-white hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
 					>
 						<ChevronLeft className="h-5 w-5" />
 					</button>
@@ -102,7 +102,7 @@ const Testimonials = () => {
 					<button
 						onClick={nextSlide}
 						aria-label="Next testimonial"
-						className="absolute right-0 sm:right-2 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/90 dark:bg-gray-800/90 border border-gray-200/80 dark:border-gray-700 shadow-lg text-gray-700 dark:text-white hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+						className="absolute right-0 sm:right-0 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-white/90 dark:bg-gray-800/90 border border-gray-200/80 dark:border-gray-700 shadow-lg text-gray-700 dark:text-white hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
 					>
 						<ChevronRight className="h-5 w-5" />
 					</button>

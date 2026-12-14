@@ -32,8 +32,12 @@ const Footer = () => {
 						custom={0}
 						className="flex items-center justify-center space-x-3 mb-6"
 					>
-						<div className="p-2 rounded-xl bg-gradient-to-r from-blue-500 to-purple-600">
-							<Heart className="h-6 w-6 text-white" />
+						<div className="p-2 rounded-xl">
+							<img
+								src="/images/unitylogo.jpeg"
+								alt="Unity Logo"
+								className="w-14 h-14 rounded-full"
+							/>
 						</div>
 
 						<span className="text-2xl font-bold text-white">
