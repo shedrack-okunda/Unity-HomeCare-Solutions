@@ -36,7 +36,7 @@ const Footer = () => {
 							<img
 								src="/images/unitylogo.jpeg"
 								alt="Unity Logo"
-								className="w-14 h-14 rounded-full"
+								className="w-13 h-13 rounded-full"
 							/>
 						</div>
 
