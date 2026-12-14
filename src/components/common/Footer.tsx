@@ -32,7 +32,7 @@ const Footer = () => {
 						custom={0}
 						className="flex items-center justify-center space-x-3 mb-6"
 					>
-						<div className="p-2 rounded-xl">
+						<div>
 							<img
 								src="/images/unitylogo.jpeg"
 								alt="Unity Logo"
