@@ -15,10 +15,10 @@ const WhatsAppFloat = () => {
 			className="
                 fixed bottom-20 md:bottom-6 right-6 z-[100]
                 w-14 h-14 md:w-16 md:h-16 rounded-full
-                bg-green-500 hover:bg-green-600
-                text-white shadow-2xl
+                bg-[#25D366] hover:bg-[#20bd5a]
+                text-white border-2 border-surface shadow-2xl
                 flex items-center justify-center
-                transition-all duration-300
+                transition-colors duration-300
             "
 			aria-label="Chat with us on WhatsApp"
 		>

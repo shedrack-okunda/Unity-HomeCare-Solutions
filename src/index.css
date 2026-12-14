@@ -1,1 +1,74 @@
-@import 'tailwindcss'
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*  LIGHT MODE */
+:root {
+	--bg-surface: #fdfbf7; /* Soft Warm Cream (Logo background) */
+	--bg-surface-alt: #f5efe4; /* Warm Sand (For subtle hero gradients/cards) */
+	--bg-card: #ffffff; /* Crisp White for elevated cards */
+
+	--text-primary: #3b1713; /* Deep Espresso (High-contrast readable text) */
+	--text-muted: #6e524d; /* Warm Taupe (Secondary paragraphs) */
+
+	--brand-primary: #59231d; /* Logo Deep Burgundy-Brown (Primary Buttons) */
+	--brand-hover: #732f27; /* Slightly lighter Burgundy for hover */
+	--brand-accent: #c9963b; /* Logo Ochre Gold (Highlights & Gradients) */
+	--brand-on-primary: #fdfbf7; /* Cream text on dark burgundy buttons */
+
+	--badge-bg: #f4ead5; /* Soft Gold Tint */
+	--badge-text: #59231d; /* Deep Burgundy text */
+	--badge-border: #e3cfa6; /* Warm Gold border */
+
+	--border-subtle: #e6dccb; /* Soft Sand border */
+}
+
+/* 3. DARK MODE */
+.dark {
+	--bg-surface: #140d0c; /* Deep Warm Charcoal-Espresso (Replaces gray-900) */
+	--bg-surface-alt: #1f1412; /* Rich Cocoa (For subtle hero gradients) */
+	--bg-card: #241816; /* Elevated Dark Espresso Card */
+
+	--text-primary: #f7f1e5; /* Warm Ivory (Easy on the eyes at night) */
+	--text-muted: #c2b2ac; /* Soft Warm Gray-Taupe */
+
+	--brand-primary: #d9a74a; /* Luminous Warm Gold (Pops on dark backgrounds) */
+	--brand-hover: #e5b863; /* Brighter Gold on hover */
+	--brand-accent: #f0c975; /* Soft Champagne Gold (For gradient text) */
+	--brand-on-primary: #1a0f0d; /* Dark Espresso text on gold buttons for AAA contrast */
+
+	--badge-bg: #2e1d19; /* Deep Warm Amber-Brown */
+	--badge-text: #ecc06d; /* Warm Gold text */
+	--badge-border: #523828; /* Muted Bronze border */
+
+	--border-subtle: #362522; /* Subtle Warm Espresso border */
+}
+
+@theme inline {
+	--color-surface: var(--bg-surface);
+	--color-surface-alt: var(--bg-surface-alt);
+	--color-card: var(--bg-card);
+
+	--color-ink: var(--text-primary);
+	--color-ink-muted: var(--text-muted);
+
+	--color-brand: var(--brand-primary);
+	--color-brand-hover: var(--brand-hover);
+	--color-accent: var(--brand-accent);
+	--color-on-brand: var(--brand-on-primary);
+
+	--color-badge: var(--badge-bg);
+	--color-badge-ink: var(--badge-text);
+	--color-badge-edge: var(--badge-border);
+
+	--color-edge: var(--border-subtle);
+}
+
+@layer base {
+	body {
+		background-color: var(--bg-surface);
+		color: var(--text-primary);
+		transition:
+			background-color 0.25s ease,
+			color 0.25s ease;
+	}
+}

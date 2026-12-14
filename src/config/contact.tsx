@@ -9,20 +9,20 @@ export const CONTACT_CARDS = [
 			<div>
 				<a
 					href="tel:+254703919412"
-					className="text-blue-600 dark:text-blue-400 font-semibold hover:underline transition-colors"
+					className="text-brand hover:text-accent font-semibold hover:underline transition-colors"
 				>
 					+254 703 919 412
 				</a>
-				<span className="text-gray-600 dark:text-gray-400">{" / "}</span>
+				<span className="text-ink-muted">{" / "}</span>
 				<a
 					href="tel:+254724551516"
-					className="text-blue-600 dark:text-blue-400 font-semibold hover:underline transition-colors"
+					className="text-brand hover:text-accent font-semibold hover:underline transition-colors"
 				>
 					+254 724 551 516
 				</a>
 			</div>
 		),
-		gradient: "from-blue-500 to-cyan-500",
+		gradient: "from-brand to-accent",
 	},
 	{
 		icon: Mail,
@@ -32,23 +32,19 @@ export const CONTACT_CARDS = [
 		content: (
 			<a
 				href="mailto:unitycarehomes2017@gmail.com"
-				className="text-purple-600 dark:text-purple-400 font-semibold hover:underline transition-colors"
+				className="text-brand hover:text-accent font-semibold hover:underline transition-colors"
 			>
 				unitycarehomes2017@gmail.com
 			</a>
 		),
-		gradient: "from-purple-500 to-pink-500",
+		gradient: "from-brand-hover to-accent",
 	},
 	{
 		icon: MapPin,
 		title: "Visit Us",
 		description:
 			"Visit us or schedule a consultation with our care coordinators",
-		content: (
-			<p className="text-green-600 dark:text-green-400 font-semibold">
-				Nairobi, Kenya
-			</p>
-		),
-		gradient: "from-green-500 to-teal-500",
+		content: <p className="text-brand font-semibold">Nairobi, Kenya</p>,
+		gradient: "from-brand to-brand-hover",
 	},
 ];

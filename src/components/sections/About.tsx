@@ -26,7 +26,7 @@ const AboutUs = () => {
 			<section
 				id="about"
 				aria-labelledby="about-title"
-				className="py-12 px-6 bg-white dark:bg-gray-900"
+				className="py-12 px-6 bg-surface transition-colors duration-300"
 			>
 				<div className="container mx-auto">
 					<div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -41,15 +41,15 @@ const AboutUs = () => {
 							>
 								<h2
 									id="about-title"
-									className="text-4xl lg:text-5xl font-bold text-gray-900 dark:text-white text-center lg:text-left"
+									className="text-4xl lg:text-5xl font-bold text-ink text-center lg:text-left"
 								>
 									Why Families Trust{" "}
-									<span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+									<span className="bg-gradient-to-r from-brand to-accent bg-clip-text text-transparent">
 										Unity HomeCare Solutions?
 									</span>
 								</h2>
 
-								<p className="text-xl text-center lg:text-left leading-relaxed text-gray-600 dark:text-gray-300">
+								<p className="text-xl text-center lg:text-left leading-relaxed text-ink-muted">
 									We bring professional and compassionate healthcare directly
 									into the home, so families can feel confident their loved ones
 									are safe, cared for, and treated with dignity. We don’t just
@@ -70,16 +70,18 @@ const AboutUs = () => {
 											viewport={{ once: true, amount: 0.2 }}
 											custom={i}
 											variants={cardVariants}
-											className={`p-6 rounded-xl border ${card.classes}`}
+											className="p-6 rounded-xl bg-card border border-edge shadow-sm hover:border-accent/60 transition-colors"
 										>
-											<IconComponent
-												aria-hidden="true"
-												className={`h-8 w-8 mb-4 ${card.iconColor}`}
-											/>
-											<h3 className="font-semibold mb-2 text-gray-900 dark:text-white">
+											<div className="w-12 h-12 rounded-lg bg-badge border border-badge-edge flex items-center justify-center mb-4">
+												<IconComponent
+													aria-hidden="true"
+													className="h-6 w-6 text-brand"
+												/>
+											</div>
+											<h3 className="font-semibold mb-2 text-ink">
 												{card.title}
 											</h3>
-											<p className="text-sm text-gray-600 dark:text-gray-300">
+											<p className="text-sm text-ink-muted leading-relaxed">
 												{card.desc}
 											</p>
 										</motion.div>
@@ -101,15 +103,15 @@ const AboutUs = () => {
 											viewport={{ once: true, amount: 0.2 }}
 											custom={i}
 											variants={cardVariants}
-											className={`p-6 rounded-2xl border ${card.classes}`}
+											className="p-6 rounded-2xl bg-surface-alt border border-edge shadow-sm hover:border-accent/60 transition-colors"
 										>
-											<IconComponent
-												aria-hidden="true"
-												className={`h-8 w-8 mb-4 ${card.iconColor}`}
-											/>
-											<h4 className="font-semibold text-gray-900 dark:text-white">
-												{card.title}
-											</h4>
+											<div className="w-12 h-12 rounded-xl bg-badge border border-badge-edge flex items-center justify-center mb-4">
+												<IconComponent
+													aria-hidden="true"
+													className="h-6 w-6 text-accent"
+												/>
+											</div>
+											<h4 className="font-semibold text-ink">{card.title}</h4>
 										</motion.div>
 									);
 								})}

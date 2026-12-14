@@ -19,7 +19,7 @@ const Footer = () => {
 
 	return (
 		<footer
-			className="py-12 px-6 bg-gray-800 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800"
+			className="py-12 px-6 bg-surface-alt border-t border-edge transition-colors duration-300"
 			aria-label="Footer"
 		>
 			<div className="container mx-auto">
@@ -32,15 +32,13 @@ const Footer = () => {
 						custom={0}
 						className="flex items-center justify-center space-x-3 mb-6"
 					>
-						<div>
-							<img
-								src="/images/unitylogo.jpeg"
-								alt="Unity Logo"
-								className="w-12 h-12 rounded-full"
-							/>
-						</div>
+						<img
+							src="/images/unitylogo.jpeg"
+							alt="Unity Logo"
+							className="w-12 h-12 rounded-full border border-edge object-cover"
+						/>
 
-						<span className="text-2xl font-bold text-white">
+						<span className="text-2xl font-bold text-ink">
 							Unity HomeCare Solutions
 						</span>
 					</motion.div>
@@ -51,7 +49,7 @@ const Footer = () => {
 						viewport={{ once: true, amount: 0.2 }}
 						variants={fadeUp}
 						custom={1}
-						className="text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto"
+						className="text-ink-muted mb-8 max-w-2xl mx-auto"
 					>
 						We are committed to providing safe, respectful, and compassionate
 						home care — supporting families across Nairobi with dignity,
@@ -68,17 +66,18 @@ const Footer = () => {
 					>
 						<a
 							href="tel:+254703919412"
-							className="text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+							aria-label="Call Unity HomeCare Solutions"
+							className="p-2.5 rounded-full bg-card border border-edge text-ink hover:text-brand hover:border-brand transition-colors"
 						>
-							{" "}
-							<Phone className="h-6 w-6" />
+							<Phone className="h-5 w-5" />
 						</a>
 
 						<a
 							href="mailto:unityhomecare874@gmail.com"
-							className="text-gray-500 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+							aria-label="Email Unity HomeCare Solutions"
+							className="p-2.5 rounded-full bg-card border border-edge text-ink hover:text-brand hover:border-brand transition-colors"
 						>
-							<Mail className="h-6 w-6" />
+							<Mail className="h-5 w-5" />
 						</a>
 					</motion.div>
 
@@ -88,13 +87,13 @@ const Footer = () => {
 						viewport={{ once: true, amount: 0.2 }}
 						variants={fadeUp}
 						custom={3}
-						className="border-t border-gray-300 dark:border-gray-700 pt-8"
+						className="border-t border-edge pt-8 space-y-1"
 					>
-						<p className="text-gray-50">
+						<p className="text-ink font-medium">
 							Available 24/7 for home care support across Nairobi
 						</p>
 
-						<p className="text-gray-500 text-sm">
+						<p className="text-ink-muted text-sm">
 							© {year} Unity HomeCare Solutions. Caring for families with
 							dignity and respect.
 						</p>

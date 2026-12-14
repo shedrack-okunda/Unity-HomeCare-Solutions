@@ -3,7 +3,6 @@ import { motion, type Variants } from "framer-motion";
 import type React from "react";
 import { CONTACT_CARDS } from "../../config/contact";
 
-// 🎬 Streamlined Animation Variants
 const headingVariants: Variants = {
 	hidden: { opacity: 0, y: 30 },
 	visible: {
@@ -27,7 +26,7 @@ const Contact: React.FC = () => {
 		<section
 			id="contact"
 			aria-labelledby="contact-heading"
-			className="py-12 px-6 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-gray-800 dark:to-gray-900"
+			className="py-12 px-6 bg-gradient-to-br from-surface via-surface-alt to-badge/40 transition-colors duration-300"
 		>
 			<div className="container mx-auto">
 				{/* Header */}
@@ -38,10 +37,10 @@ const Contact: React.FC = () => {
 						whileInView="visible"
 						viewport={{ once: true, amount: 0.2 }}
 						variants={headingVariants}
-						className="text-4xl lg:text-5xl font-bold mb-6 text-gray-900 dark:text-white"
+						className="text-4xl lg:text-5xl font-bold mb-6 text-ink"
 					>
 						Speak to{" "}
-						<span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+						<span className="bg-gradient-to-r from-brand to-accent bg-clip-text text-transparent">
 							Our Care Team
 						</span>
 					</motion.h2>
@@ -51,7 +50,7 @@ const Contact: React.FC = () => {
 						whileInView="visible"
 						viewport={{ once: true, amount: 0.2 }}
 						variants={headingVariants}
-						className="text-xl max-w-3xl mx-auto text-gray-600 dark:text-gray-300"
+						className="text-xl max-w-3xl mx-auto text-ink-muted"
 					>
 						We are here to support you when care decisions matter most. Whether
 						you need urgent assistance or long-term home care guidance, our team
@@ -73,20 +72,18 @@ const Contact: React.FC = () => {
 								variants={cardVariants}
 								whileHover={{ y: -6 }}
 								transition={{ duration: 0.2, ease: "easeOut" }}
-								className="p-8 rounded-2xl text-center bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-md hover:shadow-xl transition-shadow duration-300 flex flex-col justify-between"
+								className="p-8 rounded-2xl text-center bg-card border border-edge shadow-md hover:shadow-xl hover:border-accent/60 transition-all duration-300 flex flex-col justify-between"
 							>
 								<div>
-									<div
-										className={`w-16 h-16 bg-gradient-to-r ${card.gradient} rounded-full flex items-center justify-center mx-auto mb-6 text-white shadow-md`}
-									>
+									<div className="w-16 h-16 bg-gradient-to-r from-brand to-accent rounded-full flex items-center justify-center mx-auto mb-6 text-on-brand shadow-md">
 										<IconComponent className="h-8 w-8" aria-hidden="true" />
 									</div>
 
-									<h3 className="text-xl font-semibold mb-3 text-gray-900 dark:text-white">
+									<h3 className="text-xl font-semibold mb-3 text-ink">
 										{card.title}
 									</h3>
 
-									<p className="text-gray-600 dark:text-gray-300 mb-6 text-sm leading-relaxed">
+									<p className="text-ink-muted mb-6 text-sm leading-relaxed">
 										{card.description}
 									</p>
 								</div>
@@ -104,9 +101,12 @@ const Contact: React.FC = () => {
 						whileInView="visible"
 						viewport={{ once: true, amount: 0.2 }}
 						variants={headingVariants}
-						className="inline-flex items-center px-6 py-3 rounded-full bg-blue-100 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300 border border-blue-200 dark:border-blue-700"
+						className="inline-flex items-center px-6 py-3 rounded-full bg-badge text-badge-ink border border-badge-edge"
 					>
-						<Clock className="h-5 w-5 mr-2 shrink-0" aria-hidden="true" />
+						<Clock
+							className="h-5 w-5 mr-2 shrink-0 text-accent"
+							aria-hidden="true"
+						/>
 						<span className="font-medium text-sm sm:text-base">
 							24/7 Care Support Available — We’re always here when you need us
 						</span>
